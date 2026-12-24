@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 6,
+  "product": "maayan-forge",
+  "copilotTaskFormat": "skills",
+  "version": "0.1.0-beta.5",
+  "sourceCommit": "966cf6678f4bd8f02ce086e099c28931456c07b8",
+  "profile": "backend-dotnet-delivery",
+  "agents": [
+    "copilot"
+  ],
+  "skills": [
+    "dotnet-service-delivery",
+    "backend-testing",
+    "backend-handoff",
+    "backend-messaging",
+    "backend-review-checklist",
+    "api-resilience",
+    "project-setup",
+    "refactor-safely",
+    "dependency-upgrade",
+    "compliance-check",
+    "adr-writer",
+    "qa-validation",
+    "code-review-checklist",
+    "github-handoff"
+  ],
+  "resources": {
+    "dotnet-service-delivery": [
+      "references/backend-standards.md"
+    ],
+    "backend-testing": [
+      "references/nestjs.md",
+      "references/dotnet.md"
+    ],
+    "backend-handoff": [
+      "references/nestjs.md",
+      "references/dotnet.md"
+    ],
+    "backend-review-checklist": [
+      "references/nestjs.md",
+      "references/dotnet.md"
+    ],
+    "qa-validation": [
+      "references/web-quality.md",
+      "references/frontend-security-forms.md",
+      "references/component-contracts.md",
+      "references/api-data-tables.md",
+      "references/css-standards.md",
+      "references/website-discoverability.md"
+    ]
+  },
+  "adapters": [
+    {
+      "id": "backend",
+      "name": "maayan-forge-backend-developer"
+    },
+    {
+      "id": "qa-execute",
+      "name": "maayan-forge-qa-engineer"
+    },
+    {
+      "id": "review",
+      "name": "maayan-forge-reviewer"
+    },
+    {
+      "id": "qa",
+      "name": "maayan-forge-qa-reviewer"
+    }
+  ],
+  "qualityGates": false,
+  "maturity": "experimental",
+  "discoveryStatus": "untested",
+  "files": {
+    ".github/agents/maayan-forge-backend-developer.agent.md": "eba330d5db2d8f64d3ccbd84ae8313e4de60fdace56b006c0c6d7545f6d36c3b",
+    ".github/agents/maayan-forge-delivery-lead.agent.md": "e10b3b82be710767423b8d09cb1f244231fd0220fc57faa5ed611995550daf8f",
+    ".github/agents/maayan-forge-qa-engineer.agent.md": "476684ec086d54cf96611f68e45a833a23df1e229c90729c40c63e6f03839829",
+    ".github/agents/maayan-forge-qa-reviewer.agent.md": "626e3a387636f8e75c2e9c7200247cf528ae85e0deaf87b2b94aad52793c43c3",
+    ".github/agents/maayan-forge-reviewer.agent.md": "5a60a5bc5b64bece860d58a946d4e05f12697b16e7dee686a964ca85c52e0b50",
+    ".github/instructions/maayan-forge-routing.instructions.md": "00803073f18a09924e7f53a5b6716dfbcefa9ca286cf32feced704efb7dd85fc",
+    ".github/skills/adr-writer/SKILL.md": "091f12017cf3d81c72934e623930b43cf30ce9915ccf6e52810990989c41f068",
+    ".github/skills/api-resilience/SKILL.md": "ca8af5fab1970e7bf4d744b794db3a123f9b0cf959b984fdb535c8bf17261e0d",
+    ".github/skills/backend-handoff/SKILL.md": "48c00cbed366dcb0a2cee6fa1e1d40c67f42d0b8a9e390d37581b449a432ebc3",
+    ".github/skills/backend-handoff/references/dotnet.md": "8f73e3b1c35bd8a4c22e780651cfd440f67b8454a73186ab155b72da0171ab81",
+    ".github/skills/backend-handoff/references/nestjs.md": "15eacc7ad4fcc69b30f49b6b245ba2b2ab520c1f16c805317e8e91d2b476a737",
+    ".github/skills/backend-messaging/SKILL.md": "1977400f1f7b354affa10b31463872054809ec45dc7ff94f1c2c91aecc6b198c",
+    ".github/skills/backend-review-checklist/SKILL.md": "1009e72a1c44fd76cdf4f30492b975de56620fd58a06a447ff50cfebd89489f1",
+    ".github/skills/backend-review-checklist/references/dotnet.md": "9a7f81fea64fe88a05f41ddbad56cfd0c684c586518c45397b83cd280f585cc7",
+    ".github/skills/backend-review-checklist/references/nestjs.md": "fd130c663d720cad7a20f3c90ad0e2f5568c90cd18c0e010dcd9f719cf732057",
+    ".github/skills/backend-testing/SKILL.md": "4785bc6b7272197de97242ffe6f479eb726882d21e5ce21115049134ead08d08",
+    ".github/skills/backend-testing/references/dotnet.md": "d4a4607d5d09840b8cf0a746f390fdde5b1fb18221815c496e57da94df1d270f",
+    ".github/skills/backend-testing/references/nestjs.md": "812faef4980f99abda983b08be674d9d58ac10fbc79d87b5f1f99defdc5ffa8d",
+    ".github/skills/code-review-checklist/SKILL.md": "572b5b5ea5f43f26d2866b423c5ddb83b6d6b530d452b763e2410a85eb4bb7fd",
+    ".github/skills/compliance-check/SKILL.md": "6d6a1e4d89298037dcacc3bdc3bc77ad1e5f661ac922579a0b9e74e096389770",
+    ".github/skills/dependency-upgrade/SKILL.md": "013487b5742ffaddca901d465d5b9781c53a3a4b9fbef7deb508bf39b0d1b88b",
+    ".github/skills/dotnet-service-delivery/SKILL.md": "99fb1446c6fba96ae0d0b8e4fc9881e00cb5aab09f708966dee06b63a90ca717",
+    ".github/skills/dotnet-service-delivery/references/backend-standards.md": "5b63d9d5bc6786a4dd0bae35246bc25f57e156c7983ee13db897d65da959899e",
+    ".github/skills/github-handoff/SKILL.md": "b93cb2e1f8dcecb69798b9a3fbf2378275ef5210674e2eedca4af66ebe35a569",
+    ".github/skills/maayan-forge-backend/SKILL.md": "9e85fdae39f43c9c6e86211f58494216c2cf87194109f48b019153e846ef104f",
+    ".github/skills/maayan-forge-deliver/SKILL.md": "50559daf22c0957ecc76d2b529253196b8cb1dc66c333ff0ca00870eba6eb10f",
+    ".github/skills/maayan-forge-qa-execute/SKILL.md": "e2a54e699b41e96006db97e8dcee5489d6def38d9d3e865846b4bce498393aeb",
+    ".github/skills/maayan-forge-qa/SKILL.md": "3a56f9b93d8c8bbbac01b8b616ea4f0e788cce25bab137389359f326e6b39e6e",
+    ".github/skills/maayan-forge-review/SKILL.md": "6f7ee01e2dbedc57c8935deb8d919208803aeb624923065c85d48294cf212067",
+    ".github/skills/project-setup/SKILL.md": "4bd25e2cec5c2711f08fbf4dc630f94a7bc73bea0a29c5bae10fa32af58d9401",
+    ".github/skills/qa-validation/SKILL.md": "c357b7021fcc14328f8e29c46683e76bbc9769813e7aba50f107d24dfb1493e0",
+    ".github/skills/qa-validation/references/api-data-tables.md": "494ec6335c2304ad27c57b27de7076619ea222140ef16cb52c89d1d9207b9ae5",
+    ".github/skills/qa-validation/references/component-contracts.md": "d6277e2b596ff7319d9261c48e383894cef0e864c55b4c835f6a924a403b648f",
+    ".github/skills/qa-validation/references/css-standards.md": "965aee0c0d59922063e876b667d11dd8b4623690a4fe51194b515f6e1f7421cf",
+    ".github/skills/qa-validation/references/frontend-security-forms.md": "e128517a64540d2f1b9b74b2faae0375455db2b05838735e71d6fe925fb7d696",
+    ".github/skills/qa-validation/references/web-quality.md": "4feed33d662e0a2de18ce1464817583d86af5b8e0e69878860e6ba12bf99d651",
+    ".github/skills/qa-validation/references/website-discoverability.md": "2ae9ac41b6f4c6d48140fdb15a2858f81d7e4978ca0410b67d9673209f0df96c",
+    ".github/skills/refactor-safely/SKILL.md": "0a8e7d09ba39eef8a9d522f745bc551d94e9896d04dd72242c739cc8c92b3dcf"
+  },
+  "routingVersion": 1,
+  "handoffVersion": 1,
+  "pipeline": [
+    "backend",
+    "qa-execute",
+    "review"
+  ],
+  "roleSkillsVersion": 1,
+  "roleSkills": {
+    "backend": [
+      "dotnet-service-delivery",
+      "backend-testing",
+      "backend-handoff",
+      "backend-messaging",
+      "api-resilience",
+      "project-setup",
+      "refactor-safely",
+      "dependency-upgrade",
+      "compliance-check",
+      "adr-writer",
+      "github-handoff"
+    ],
+    "qa-execute": [
+      "qa-validation",
+      "github-handoff",
+      "backend-testing"
+    ],
+    "review": [
+      "code-review-checklist",
+      "qa-validation",
+      "backend-review-checklist"
+    ],
+    "qa": [
+      "qa-validation"
+    ]
+  }
+}
